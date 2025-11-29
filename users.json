@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "Mehrona",
+    "email": "mehrona@example.com"
+  },
+  {
+    "id": 2,
+    "name": "Ali",
+    "email": "ali@example.com"
+  },
+   {
+    "id": 3,
+    "name": "Shaxnoza",
+    "email": "shaxnoza@example.com"
+  },
+   {
+    "id": 4,
+    "name": "Abos",
+    "email": "abos@example.com"
+  },
+   {
+    "id": 5,
+    "name": "Charos",
+    "email": "charos@example.com"
+  },
+   {
+    "id": 6,
+    "name": "Abror",
+    "email": "abror@example.com"
+  },
+   {
+    "id": 7,
+    "name": "Alisher",
+    "email": "alisher@example.com"
+  },
+   {
+    "id": 8,
+    "name": "Rano",
+    "email": "rano@example.com"
+  },
+   {
+    "id": 9,
+    "name": "Qosim",
+    "email": "Qosim@example.com"
+  },
+   {
+    "id": 10,
+    "name": "Sabrina",
+    "email": "Sabrina@example.com"
+  }
+]
